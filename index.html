@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brezn – local Nostr feed for your neighborhood</title>
+    <meta
+      name="description"
+      content="Brezn is a Nostr PWA for local posts. You see posts from an area of about 5 × 5 km, without a GPS pin or a company account. Use it in the browser, as a PWA, via the Android APK, or in Tor Browser."
+    />
+    <link rel="canonical" href="https://dabena.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="/icons/brezn.svg" />
+    <link rel="apple-touch-icon" href="/icons/brezn-192.png" />
+    <meta name="theme-color" content="#f4f1ea" />
+    <meta name="color-scheme" content="light dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dabena.github.io/" />
+    <meta property="og:title" content="Brezn – local Nostr feed for your neighborhood" />
+    <meta
+      property="og:description"
+      content="Local posts on Nostr. Area of about 5 × 5 km, no GPS pin, no company account. PWA, Android APK, or Tor Browser."
+    />
+    <meta property="og:image" content="https://dabena.github.io/img/brezn-app.png" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Brezn – local Nostr feed for your neighborhood" />
+    <meta
+      name="twitter:description"
+      content="Local posts on Nostr. Area of about 5 × 5 km, no GPS pin, no company account."
+    />
+    <meta name="twitter:image" content="https://dabena.github.io/img/brezn-app.png" />
+
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Brezn",
+        "alternateName": "Brezn Nostr",
+        "description": "Nostr PWA for local posts. Posts from an area of about 5 × 5 km, tagged with geohash cells.",
+        "url": "https://dabena.github.io/Brezn/",
+        "applicationCategory": "SocialNetworkingApplication",
+        "operatingSystem": "Web, Android, iOS (PWA)",
+        "inLanguage": "en",
+        "screenshot": "https://dabena.github.io/img/brezn-app.png",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "DaBena",
+          "url": "https://github.com/DaBena"
+        },
+        "codeRepository": "https://github.com/DaBena/Brezn",
+        "license": "https://opensource.org/licenses/MIT"
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+
+    <header class="top">
+      <a class="brand" href="/">
+        <img src="/icons/brezn.svg" width="46" height="40" alt="" />
+        <span>Brezn</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#install">Install</a>
+        <a href="https://github.com/DaBena/Brezn">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="kicker">Nostr · local · open source</p>
+          <h1>Local posts from around you</h1>
+          <p class="lead">
+            Brezn is a neighborhood channel on Nostr. You see what is happening nearby.
+            Instead of a GPS pin, the app shares a rough area of about 5&nbsp;×&nbsp;5&nbsp;km.
+            No company account, no central server.
+          </p>
+          <p class="actions">
+            <a class="btn primary" href="https://dabena.github.io/Brezn/">Try Brezn</a>
+            <a class="btn" href="https://github.com/DaBena/Brezn/releases/latest">Android APK</a>
+          </p>
+        </div>
+        <figure class="hero-shot">
+          <img
+            src="/img/brezn-app.png"
+            width="362"
+            height="562"
+            alt="Brezn app asking for location before showing nearby posts"
+          />
+        </figure>
+      </section>
+
+      <section id="install" class="install" aria-labelledby="install-title">
+        <h2 id="install-title">Install</h2>
+        <ul>
+          <li>
+            <strong>Android:</strong> In the browser choose “Add to Home screen”.
+          </li>
+          <li>
+            <strong>iPhone:</strong> In Safari tap Share → “Add to Home Screen”.
+          </li>
+        </ul>
+      </section>
+
+      <section class="tor" aria-labelledby="tor-title">
+        <h2 id="tor-title">Tor Browser</h2>
+        <p>
+          Open Brezn in a normal Tor Browser tab if you do not want relays to
+          receive your home IP. A PWA installed from Chrome, Edge, Safari or
+          ordinary Firefox still exposes your real IP.
+          <a href="https://github.com/DaBena/Brezn/blob/main/PRIVACY.md">Privacy</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        <a href="https://mein.online-impressum.de/dabena/">Impressum</a>
+        ·
+        <a href="https://github.com/DaBena/Brezn/blob/main/PRIVACY.md">Privacy</a>
+        ·
+        <a href="https://github.com/DaBena/Brezn/blob/main/LICENSE">MIT</a>
+      </p>
+    </footer>
+  </body>
+</html>
